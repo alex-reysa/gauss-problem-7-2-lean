@@ -1,0 +1,24 @@
+name = "GaussProblem72"
+defaultTargets = ["GaussProblem72"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "OMAStatements"
+globs = ["OMAStatements.+"]
+
+[[lean_lib]]
+name = "GaussKim"
+
+[[lean_lib]]
+name = "TruthMines"
+globs = ["TruthMines.+"]
+
+[[lean_lib]]
+name = "GaussProblem72"

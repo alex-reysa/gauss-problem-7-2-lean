@@ -1,0 +1,20 @@
+@GaussProblem72.lt_three_zgroup_or_nilpotent : ∀ {G : Type u_1} [inst : Group G] [inst_1 : Fintype G],
+  TruthMines.Results.GaussGroupFunction.gaussFun G < 3 →
+    (∀ (p : ℕ) [Fact (Nat.Prime p)] (P : Sylow p G), IsCyclic ↥↑P) ∨ Group.IsNilpotent G
+GaussProblem72.problem_7_2_classification : ∀ (G : Type u_1) [inst : Group G] [inst_1 : Fintype G],
+  TruthMines.Results.GaussGroupFunction.gaussFun G < 3 ↔ TruthMines.Results.GaussGroupFunction.IsBelowThreeGroup G
+GaussProblem72.problem_7_2_classification_real : ∀ (G : Type u_1) [inst : Group G] [inst_1 : Fintype G],
+  OMA.S_gauss_group_values_below_seven_halves.f G < 3 ↔ TruthMines.Results.GaussGroupFunction.IsBelowThreeGroup G
+GaussProblem72.problem_7_2_values_below_three : ∀ (G : Type u_1) [inst : Group G] [inst_1 : Fintype G],
+  TruthMines.Results.GaussGroupFunction.gaussFun G < 3 →
+    TruthMines.Results.GaussGroupFunction.gaussFun G = 1 ∨
+      TruthMines.Results.GaussGroupFunction.gaussFun G = 2 ∨
+        ∃ k ≥ 1, TruthMines.Results.GaussGroupFunction.gaussFun G = 3 - 1 / 2 ^ k
+Gauss.allValues : OMA.S_gauss_group_values_below_seven_halves.I ∩ Set.Ico 1 (7 / 2) =
+    {1, 2, 3} ∪ {x | ∃ k, 1 ≤ k ∧ x = 3 - 1 / 2 ^ k} ∧
+  IsLeast (derivedSet OMA.S_gauss_group_values_below_seven_halves.I) 3
+'GaussProblem72.lt_three_zgroup_or_nilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussProblem72.problem_7_2_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussProblem72.problem_7_2_classification_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GaussProblem72.problem_7_2_values_below_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gauss.allValues' depends on axioms: [propext, Classical.choice, Quot.sound]
